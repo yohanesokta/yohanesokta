@@ -78,34 +78,11 @@ Archive on [gitcrft.netlify.app](https://gitcrft.netlify.app/yohanesokta?tab=rep
 </td></tr></table>
 
 ### Gear
-<table><tr><td valign="top" width="50%">
 
-<pre>
-╭─ Linux · yohanesokta@lenovo-compt ─────────╮
-│ Host    : IdeaPad 3 14ITL6 (82H7)          │
-│ OS      : CachyOS x86_64                   │
-│ Kernel  : Linux 7.3.9-1-cachyos            │
-│ WM      : niri 26.04 (Wayland)             │
-│ Shell   : fish 4.9.3 · kitty               │
-│ CPU     : Intel Core i3-1115G4 @ 4.10GHz   │
-│ GPU     : Intel UHD Graphics G4            │
-│ RAM     : 8 GiB · 200G + 120G SSD          │
-│ Screen  : 14" 1920x1080 @ 60Hz             │
-╰────────────────────────────────────────────╯
-</pre>
-</td><td valign="top" width="50%">
-
-<pre>
-╭─ macOS · viyo@viyos-mbp ───────────────────╮
-│ Host    : MacBook Pro 13" (2017)           │
-│ OS      : macOS Tahoe 26.7.5 x86_64        │
-│ Kernel  : Darwin 25.6.0                    │
-│ WM      : Quartz · Liquid Glass            │
-│ Shell   : zsh 5.9 · ghostty                │
-│ CPU     : Intel Core i5-7200U @ 2.71GHz    │
-│ GPU     : Intel HD Graphics 620            │
-│ RAM     : 8 GiB · 120G SSD (APFS)          │
-│ Screen  : 13" 1366x768 @ 60Hz              │
-╰────────────────────────────────────────────╯
-</pre>
-</td></tr></table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/gear-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/gear-light.svg" />
+    <img alt="Laptop Gear — IdeaPad 3 14ITL6 (CachyOS) & MacBook Pro 13-inch (macOS Tahoe)" src="./assets/gear-dark.svg" width="100%" />
+  </picture>
+</p>
