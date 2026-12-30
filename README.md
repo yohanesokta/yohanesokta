@@ -10,6 +10,11 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square&logo=cplusplus&logoColor=00599C)
 ![Rust](https://img.shields.io/badge/Rust-18181b?style=flat-square&logo=rust&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-18181b?style=flat-square&logo=go&logoColor=00ADD8)
+![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=3178C6)
+![PHP](https://img.shields.io/badge/PHP-18181b?style=flat-square&logo=php&logoColor=777BB4)
+![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 ![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=FCC624)
 ![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=2496ED)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=4169E1)
@@ -70,4 +75,37 @@ More on [yohanesokta.github.io](https://yohanesokta.github.io/#projects)
 [octaoss](https://github.com/octaoss) — Linux utilities, audio libraries, and personal OSS packages
 
 Archive on [gitcrft.netlify.app](https://gitcrft.netlify.app/yohanesokta?tab=repositories)
+</td></tr></table>
+
+### Gear
+<table><tr><td valign="top" width="50%">
+
+<pre>
+╭─ Linux · yohanesokta@lenovo-compt ─────────╮
+│ Host    : IdeaPad 3 14ITL6 (82H7)          │
+│ OS      : CachyOS x86_64                   │
+│ Kernel  : Linux 7.3.9-1-cachyos            │
+│ WM      : niri 26.04 (Wayland)             │
+│ Shell   : fish 4.9.3 · kitty               │
+│ CPU     : Intel Core i3-1115G4 @ 4.10GHz   │
+│ GPU     : Intel UHD Graphics G4            │
+│ RAM     : 8 GiB · 200G + 120G SSD          │
+│ Screen  : 14" 1920x1080 @ 60Hz             │
+╰────────────────────────────────────────────╯
+</pre>
+</td><td valign="top" width="50%">
+
+<pre>
+╭─ macOS · viyo@viyos-mbp ───────────────────╮
+│ Host    : MacBook Pro 13" (2017)           │
+│ OS      : macOS Tahoe 26.7.5 x86_64        │
+│ Kernel  : Darwin 25.6.0                    │
+│ WM      : Quartz · Liquid Glass            │
+│ Shell   : zsh 5.9 · ghostty                │
+│ CPU     : Intel Core i5-7200U @ 2.71GHz    │
+│ GPU     : Intel HD Graphics 620            │
+│ RAM     : 8 GiB · 120G SSD (APFS)          │
+│ Screen  : 13" 1366x768 @ 60Hz              │
+╰────────────────────────────────────────────╯
+</pre>
 </td></tr></table>
