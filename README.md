@@ -1,4 +1,20 @@
-Informatics student at Universitas Trunojoyo Madura working on backend, Linux, and low-level systems — where behavior is deterministic and failure is traceable. Currently building [VIYOs](https://github.com/yohanesokta/VIYOs), [runit-rs](https://github.com/yohanesokta/runit-rs), and [WebServices-Gajah](https://github.com/yohanesokta/WebServices-Gajah). View [my portfolio](https://yohanesokta.github.io/), find me on [LinkedIn](https://www.linkedin.com/in/yohanesokta/) or [Instagram](https://www.instagram.com/yohanesoktanio/), or browse my [school project archive](https://gitcrft.netlify.app/yohanesokta?tab=repositories).
+### Yohanes Oktanio
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-yohanesokta.github.io-10b981?style=flat-square&logo=githubpages&logoColor=white)](https://yohanesokta.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yohanesokta-0A66C2?style=flat-square)](https://www.linkedin.com/in/yohanesokta/)
+[![Instagram](https://img.shields.io/badge/Instagram-@yohanesoktanio-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/yohanesoktanio/)
+[![Archive](https://img.shields.io/badge/Archive-School_Projects-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitcrft.netlify.app/yohanesokta?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=yohanesokta&label=Views&color=18181b&style=flat-square)
+
+![C](https://img.shields.io/badge/C-18181b?style=flat-square&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Rust](https://img.shields.io/badge/Rust-18181b?style=flat-square&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-18181b?style=flat-square&logo=go&logoColor=00ADD8)
+![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=FCC624)
+![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker&logoColor=2496ED)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=4169E1)
+
+Informatics student at Universitas Trunojoyo Madura working on backend, Linux, and low-level systems — *where behavior is deterministic and failure is traceable.* Currently building [VIYOs](https://github.com/yohanesokta/VIYOs), [runit-rs](https://github.com/yohanesokta/runit-rs), and [WebServices-Gajah](https://github.com/yohanesokta/WebServices-Gajah).
 
 <table><tr><td valign="top" width="33%">
 
