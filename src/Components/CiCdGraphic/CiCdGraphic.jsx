@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useCallback, useState, useMemo } from 'react';
+import { useCallback, useMemo } from 'react';
 import { FaGitAlt, FaCloud, FaDocker } from 'react-icons/fa';
 import { SiGooglecloud, SiJenkins } from 'react-icons/si';
 import { FiArrowRight } from 'react-icons/fi';
@@ -29,7 +29,7 @@ const initialEdges = [
 
 // Custom Node Component to render the cards (moved outside CiCdGraphic)
 const CustomNode = ({ data }) => {
-    const getCardClasses = (label) => {
+    const getCardClasses = () => {
         const baseClasses = "relative p-6 shadow-xl w-60 transition-all duration-300 transform hover:scale-105";
         return `${baseClasses} rounded-lg bg-gray-800 text-white`;
     };
@@ -48,7 +48,7 @@ const CustomNode = ({ data }) => {
     };
 
     return (
-        <div className={getCardClasses(data.label)}>
+        <div className={getCardClasses()}>
             <Handle type="target" position={data.xPos === 200 ? Position.Right : Position.Left} className="w-3 h-3 bg-blue-500" /> {/* Target handle on the appropriate side */}
             <div className="absolute -top-6 left-1/2 -translate-x-1/2 flex items-center justify-center w-12 h-12 rounded-full bg-orange-500 shadow-lg text-white text-xl">
                 <data.icon />
@@ -63,10 +63,10 @@ const CustomNode = ({ data }) => {
 };
 
 const CiCdGraphic = () => {
-    const [nodes, setNodes, onNodesChange] = useNodesState(initialNodes);
+    const [nodes, , onNodesChange] = useNodesState(initialNodes);
     const [edges, setEdges, onEdgesChange] = useEdgesState(initialEdges);
 
-    const onConnect = useCallback((params) => setEdges((eds) => addEdge(params, eds)), []);
+    const onConnect = useCallback((params) => setEdges((eds) => addEdge(params, eds)), [setEdges]);
 
     const nodeTypes = useMemo(() => ({ custom: CustomNode }), []);
 

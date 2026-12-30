@@ -1,5 +1,5 @@
 /*
-	Installed from https://reactbits.dev/tailwind/
+  Installed from https://reactbits.dev/tailwind/
 */
 
 import { useRef, useEffect } from "react";
@@ -12,24 +12,23 @@ gsap.registerPlugin(ScrollTrigger, GSAPSplitText);
 const SplitText = ({
   text,
   className = "",
-  delay = 100,
+  delay = 40,
   duration = 0.6,
   ease = "power3.out",
   splitType = "chars",
-  from = { opacity: 0, y: 40 },
+  from = { opacity: 0, y: 36 },
   to = { opacity: 1, y: 0 },
   threshold = 0.1,
-  rootMargin = "-100px",
+  rootMargin = "-60px",
   textAlign = "left",
   onLetterAnimationComplete,
-  hoverEffect = false, // New prop for hover effect
+  hoverEffect = false,
 }) => {
   const ref = useRef(null);
-  const animationCompletedRef = useRef(false);
 
   useEffect(() => {
     const el = ref.current;
-    if (!el || animationCompletedRef.current) return;
+    if (!el) return;
 
     const absoluteLines = splitType === "lines";
     if (absoluteLines) el.style.position = "relative";
@@ -55,15 +54,19 @@ const SplitText = ({
         targets = splitter.chars;
     }
 
+    const listeners = [];
     targets.forEach((t) => {
       t.style.willChange = "transform, opacity";
       if (hoverEffect) {
-        t.addEventListener("mouseenter", () => {
-          gsap.to(t, { y: -5, rotation: 5, duration: 0.2, ease: "power1.out" });
-        });
-        t.addEventListener("mouseleave", () => {
-          gsap.to(t, { y: 0, rotation: 0, duration: 0.2, ease: "power1.out" });
-        });
+        const onEnter = () => {
+          gsap.to(t, { y: -4, rotation: 3, duration: 0.2, ease: "power1.out" });
+        };
+        const onLeave = () => {
+          gsap.to(t, { y: 0, rotation: 0, duration: 0.25, ease: "power2.out" });
+        };
+        t.addEventListener("mouseenter", onEnter);
+        t.addEventListener("mouseleave", onLeave);
+        listeners.push({ el: t, onEnter, onLeave });
       }
     });
 
@@ -82,7 +85,6 @@ const SplitText = ({
       },
       smoothChildTiming: true,
       onComplete: () => {
-        animationCompletedRef.current = true;
         gsap.set(targets, {
           ...to,
           clearProps: "willChange",
@@ -102,17 +104,14 @@ const SplitText = ({
     });
 
     return () => {
+      tl.scrollTrigger?.kill();
       tl.kill();
-      ScrollTrigger.getAll().forEach((t) => t.kill());
       gsap.killTweensOf(targets);
+      listeners.forEach(({ el: node, onEnter, onLeave }) => {
+        node.removeEventListener("mouseenter", onEnter);
+        node.removeEventListener("mouseleave", onLeave);
+      });
       splitter.revert();
-      if (hoverEffect) { // Clean up event listeners
-        targets.forEach((t) => {
-          gsap.killTweensOf(t); // Kill any active hover tweens
-          // Remove event listeners, if possible (GSAP doesn't return the exact function reference)
-          // For simplicity, relying on component unmount to clean up
-        });
-      }
     };
   }, [
     text,
@@ -125,14 +124,13 @@ const SplitText = ({
     threshold,
     rootMargin,
     onLetterAnimationComplete,
-    hoverEffect, // Include in dependency array
-    ref,
+    hoverEffect,
   ]);
 
   return (
     <p
       ref={ref}
-      className={`split-parent overflow-hidden text-end inline-block whitespace-normal ${className}`}
+      className={`split-parent overflow-hidden inline-block whitespace-normal ${className}`}
       style={{
         textAlign,
         wordWrap: "break-word",
